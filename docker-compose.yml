@@ -1,0 +1,10 @@
+services:
+  dardq:
+    build: .
+    privileged: true
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      - PYTHONPATH=/workspace
+    command: ["/bin/bash", "/workspace/scripts/run_experiment.sh"]
