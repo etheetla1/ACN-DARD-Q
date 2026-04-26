@@ -37,11 +37,11 @@ echo "Generating paper-ready markdown report..."
   --style paper \
   --out experiments/results/results_report.md
 
-echo "Generating slides-ready narration report..."
-.venv/bin/python experiments/generate_results_report.py \
+echo "Deriving higher-level insight metrics..."
+.venv/bin/python experiments/derive_insights.py \
   --summary experiments/results/metric_summary.csv \
-  --style slides \
-  --out experiments/results/results_slides.md
+  --out-md experiments/results/insights_report.md \
+  --out-json experiments/results/insights.json
 
 echo
 echo "Done."
@@ -52,4 +52,5 @@ echo "  - experiments/results/metric_summary.json"
 echo "  - figures/p99_timeseries_flash.png"
 echo "  - figures/novelty_table.png"
 echo "  - experiments/results/results_report.md"
-echo "  - experiments/results/results_slides.md"
+echo "  - experiments/results/insights_report.md"
+echo "  - experiments/results/insights.json"

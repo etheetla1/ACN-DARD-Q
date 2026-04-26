@@ -2,18 +2,18 @@
   {
     "scenario": "flash_crowd",
     "method": "dardq",
-    "p99_rtt_ms": 22.094,
-    "mean_rtt_ms": 14.319,
+    "p99_rtt_ms": 20.163,
+    "mean_rtt_ms": 14.0449,
     "jain_fairness": 0.985127,
     "mean_inference_ms": 1.203392,
-    "p99_gain_vs_ospf_ms": 17.067,
-    "inference_tax_ratio": 0.07051
+    "p99_gain_vs_ospf_ms": 17.08,
+    "inference_tax_ratio": 0.070456
   },
   {
     "scenario": "flash_crowd",
     "method": "ospf",
-    "p99_rtt_ms": 39.161,
-    "mean_rtt_ms": 26.2087,
+    "p99_rtt_ms": 37.243,
+    "mean_rtt_ms": 25.9394,
     "jain_fairness": 0.984893,
     "mean_inference_ms": 0.0,
     "p99_gain_vs_ospf_ms": 0.0,
@@ -22,28 +22,28 @@
   {
     "scenario": "flash_crowd",
     "method": "ryu",
-    "p99_rtt_ms": 30.754,
-    "mean_rtt_ms": 20.521,
+    "p99_rtt_ms": 28.978,
+    "mean_rtt_ms": 20.2587,
     "jain_fairness": 0.985517,
     "mean_inference_ms": 0.39919,
-    "p99_gain_vs_ospf_ms": 8.407,
-    "inference_tax_ratio": 0.047483
+    "p99_gain_vs_ospf_ms": 8.265,
+    "inference_tax_ratio": 0.048299
   },
   {
     "scenario": "resilience",
     "method": "dardq",
-    "p99_rtt_ms": 21.477,
-    "mean_rtt_ms": 10.7444,
+    "p99_rtt_ms": 19.821,
+    "mean_rtt_ms": 10.4846,
     "jain_fairness": 0.987863,
     "mean_inference_ms": 1.201194,
-    "p99_gain_vs_ospf_ms": 16.818,
-    "inference_tax_ratio": 0.071423
+    "p99_gain_vs_ospf_ms": 16.93,
+    "inference_tax_ratio": 0.070951
   },
   {
     "scenario": "resilience",
     "method": "ospf",
-    "p99_rtt_ms": 38.295,
-    "mean_rtt_ms": 18.0136,
+    "p99_rtt_ms": 36.751,
+    "mean_rtt_ms": 17.7537,
     "jain_fairness": 0.987192,
     "mean_inference_ms": 0.0,
     "p99_gain_vs_ospf_ms": 0.0,
@@ -52,28 +52,28 @@
   {
     "scenario": "resilience",
     "method": "ryu",
-    "p99_rtt_ms": 30.613,
-    "mean_rtt_ms": 14.5582,
+    "p99_rtt_ms": 28.899,
+    "mean_rtt_ms": 14.2708,
     "jain_fairness": 0.987164,
     "mean_inference_ms": 0.409683,
-    "p99_gain_vs_ospf_ms": 7.682,
-    "inference_tax_ratio": 0.05333
+    "p99_gain_vs_ospf_ms": 7.852,
+    "inference_tax_ratio": 0.052176
   },
   {
     "scenario": "sensei_semantic",
     "method": "dardq",
-    "p99_rtt_ms": 18.37,
-    "mean_rtt_ms": 13.4635,
+    "p99_rtt_ms": 16.479,
+    "mean_rtt_ms": 13.1943,
     "jain_fairness": 0.991231,
     "mean_inference_ms": 1.200248,
-    "p99_gain_vs_ospf_ms": 12.508,
-    "inference_tax_ratio": 0.095958
+    "p99_gain_vs_ospf_ms": 12.57,
+    "inference_tax_ratio": 0.095485
   },
   {
     "scenario": "sensei_semantic",
     "method": "ospf",
-    "p99_rtt_ms": 30.878,
-    "mean_rtt_ms": 24.2568,
+    "p99_rtt_ms": 29.049,
+    "mean_rtt_ms": 23.9891,
     "jain_fairness": 0.991147,
     "mean_inference_ms": 0.0,
     "p99_gain_vs_ospf_ms": 0.0,
@@ -82,11 +82,11 @@
   {
     "scenario": "sensei_semantic",
     "method": "ryu",
-    "p99_rtt_ms": 24.837,
-    "mean_rtt_ms": 19.0785,
+    "p99_rtt_ms": 23.047,
+    "mean_rtt_ms": 18.8194,
     "jain_fairness": 0.991257,
     "mean_inference_ms": 0.403695,
-    "p99_gain_vs_ospf_ms": 6.041,
-    "inference_tax_ratio": 0.066826
+    "p99_gain_vs_ospf_ms": 6.002,
+    "inference_tax_ratio": 0.06726
   }
 ]
