@@ -97,7 +97,7 @@ style: |
 
 ## Results (preliminary)
 
-![width:980px p99 latency: baseline vs DARD-Q prototype](../figures/p99_baseline_vs_dardq.png)
+<img src="./p99_baseline_vs_dardq.png" width="980" />
 
 - **Interpretation**: under the same offered load, shifting traffic off the hot **s1–s2** link when utilization crosses a threshold reduces **queueing** and improves **tail latency**.
 - **Caveat**: numbers are **environment-specific**; full baselines (OSPF, Ryu) remain **future work** for the course project.

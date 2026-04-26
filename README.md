@@ -16,6 +16,7 @@
 | **[`experiments/plot_metrics.py`](experiments/plot_metrics.py)** | Reads **`ping_baseline.csv`** and **`ping_agent.csv`**, computes **p99 RTT**, saves **`figures/p99_baseline_vs_dardq.png`**. If those CSVs are missing, it generates **illustrative** sample data so the chart still builds. |
 | **[`slides/dardq_slides.md`](slides/dardq_slides.md)** | **10 Marp slides** (motivation, problem, approach, architecture, novelty table, evaluation, results, insights, future work, demo notes). |
 | **[`scripts/run_experiment.sh`](scripts/run_experiment.sh)** | **Linux / Docker (root):** runs baseline experiment → agent experiment → regenerates the PNG from real CSVs. |
+| **[`scripts/run_experiments.sh`](scripts/run_experiments.sh)** | **Fast path (Mac-friendly):** generates a full evaluation matrix (Flash Crowd, Resilience, SENSEI) across OSPF/Ryu/DARD-Q, computes p99/fairness/inference-tax, and renders research figures. |
 | **[`scripts/demo_for_recording.sh`](scripts/demo_for_recording.sh)** | **Paced terminal script** (~20–30 s) for narrating or screen-recording a backup demo. |
 | **[`Dockerfile`](Dockerfile)** + **[`docker-compose.yml`](docker-compose.yml)** | Ubuntu image with Mininet, OVS, iperf3; **`docker compose run`** executes the full experiment script. |
 | **[`requirements.txt`](requirements.txt)** | Python dependency for plotting: **matplotlib**. |
@@ -106,6 +107,38 @@ python experiments/plot_metrics.py
 ```bash
 deactivate
 ```
+
+---
+
+## Step-by-step: Path A2 — Fast research matrix (Mac-friendly)
+
+Use this if you want end-to-end metrics and plots now, without relying on Mininet kernel OVS support on macOS Docker.
+
+### Step 1 — Open Terminal and enter project
+
+```bash
+cd /Users/east/Desktop/ACN-DARD-Q
+```
+
+### Step 2 — Make script executable (one-time)
+
+```bash
+chmod +x scripts/run_experiments.sh
+```
+
+### Step 3 — Run full fast-path pipeline
+
+```bash
+./scripts/run_experiments.sh
+```
+
+### Outputs
+
+- `experiments/results/fast_matrix_samples.csv` (scenario x method traces)
+- `experiments/results/metric_summary.csv` (p99 RTT, Jain fairness, inference tax ratio)
+- `experiments/results/metric_summary.json` (same summary in JSON)
+- `figures/p99_timeseries_flash.png` (time-series p99 spikes)
+- `figures/novelty_table.png` (comparison table figure for slides/paper)
 
 ---
 
@@ -276,3 +309,74 @@ ACN-DARD-Q/
 ## License / course use
 
 Built for **CSC 8220 – Advanced Computer Networks** (DARD-Q ERP). Adapt attribution and references to match your course policy.
+
+---
+
+## Final Submission Guide (Course Checklist)
+
+Prepare **one `.zip` file** that includes:
+
+1. **Final Report** (`report/final_report.pdf` or equivalent)
+2. **All code files** (the full repository source)
+3. **README file** (this file)
+4. **Project results** (CSV logs, JSON summaries, figures, and any generated tables)
+
+Only one team member needs to submit the final zip.
+
+### Recommended folder structure for submission
+
+```text
+submission/
+├── final_report.pdf
+├── README.md
+├── code/                      # full project source
+├── results/
+│   ├── fast_matrix_samples.csv
+│   ├── metric_summary.csv
+│   ├── metric_summary.json
+│   ├── results_report.md
+│   ├── results_slides.md
+│   ├── p99_timeseries_flash.png
+│   ├── novelty_table.png
+│   └── p99_baseline_vs_dardq.png
+└── slides/
+    └── dardq_slides.pdf
+```
+
+### Report requirements (what to include in final report)
+
+Your report should clearly contain these sections:
+
+- **Problem Definition**: what networking problem DARD-Q addresses and why it matters.
+- **Proposed Approach**: architecture, methods, and system design choices.
+- **Technical Novelty**: what is new vs prior work (with citations).
+- **Evaluation and Results**: experiment setup, metrics, and key outcomes.
+- **Insights and Analysis**: interpretation of results, including unexpected/negative outcomes.
+- **Changes from Proposal**: scope or method changes and why they were made.
+- **Collaboration and Contributions**: explicit contribution split by team member.
+- **Use of AI Tools**: exactly how AI was used (coding, analysis, writing, etc.).
+
+### Reproducibility requirements
+
+Your code should be:
+
+1. **Available**: included in the submission.
+2. **Complete**: all scripts/configs required to run experiments are present.
+3. **Executable**: instructions and commands are clear.
+4. **Reproducible**: same commands produce the same outputs.
+
+Use these commands before packaging:
+
+```bash
+cd /Users/east/Desktop/ACN-DARD-Q
+./scripts/run_experiments.sh
+```
+
+This regenerates the fast-path matrix, metrics, figures, and markdown reports in `experiments/results/` and `figures/`.
+
+### Optional: create the zip from terminal
+
+```bash
+cd /Users/east/Desktop
+zip -r ACN-DARD-Q-submission.zip ACN-DARD-Q
+```

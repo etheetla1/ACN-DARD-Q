@@ -9,9 +9,22 @@ if [[ "$(id -u)" -ne 0 ]]; then
   exit 1
 fi
 
+# Start OVS robustly in containerized environments where systemd services
+# may not spawn ovs-vswitchd.
+if command -v ovs-ctl >/dev/null 2>&1; then
+  ovs-ctl --system-id=random start >/dev/null 2>&1 || true
+elif [[ -x /usr/share/openvswitch/scripts/ovs-ctl ]]; then
+  /usr/share/openvswitch/scripts/ovs-ctl --system-id=random start >/dev/null 2>&1 || true
+fi
 service openvswitch-switch start >/dev/null 2>&1 || true
+
+if ! pgrep -x ovs-vswitchd >/dev/null 2>&1; then
+  echo "Open vSwitch daemon (ovs-vswitchd) is not running; cannot start Mininet."
+  exit 1
+fi
+
 ovs-vsctl show >/dev/null 2>&1 || {
-  echo "Open vSwitch is not running; start it before Mininet."
+  echo "Open vSwitch database is not reachable; start OVS before Mininet."
   exit 1
 }
 

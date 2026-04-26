@@ -9,3 +9,4 @@ build/
 experiments/results/*.csv
 !experiments/results/.gitkeep
 .DS_Store
+.mpl-cache/
