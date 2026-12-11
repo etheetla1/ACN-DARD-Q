@@ -29,7 +29,7 @@ def dump_port_stats(switch: str, port_no: int) -> Tuple[int, int]:
     """
     Return (rx_bytes, tx_bytes) for port_no from ovs-ofctl dump-ports.
     """
-    raw = _sh(f"ovs-ofctl dump-ports {switch} {port_no}")
+    raw = _sh(f"ovs-ofctl -O OpenFlow13 dump-ports {switch} {port_no}")  # switches speak only OpenFlow 1.3
     rx_m = re.search(r"rx pkts=\d+,\s*bytes=(\d+)", raw)
     tx_m = re.search(r"tx pkts=\d+,\s*bytes=(\d+)", raw)
     rx = int(rx_m.group(1)) if rx_m else 0

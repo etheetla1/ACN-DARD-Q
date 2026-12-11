@@ -21,7 +21,7 @@ def _ports(net) -> Dict[str, Dict[str, int]]:
             conns = sw.connectionsTo(peer)
             if conns:
                 local_intf = conns[0][0]
-                out[swname][peer.name] = int(local_intf.ofport)
+                out[swname][peer.name] = int(sw.ports[local_intf])  # Mininet keeps OpenFlow port numbers in node.ports
     return out
 
 

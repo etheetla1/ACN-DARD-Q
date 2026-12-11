@@ -44,7 +44,7 @@ class BottleneckReflexAgent:
         conns = sw.connectionsTo(peer)
         if not conns:
             raise RuntimeError(f"No link {self.cfg.switch}->{self.cfg.peer}")
-        self._port_no = int(conns[0][0].ofport)
+        self._port_no = int(sw.ports[conns[0][0]])
         return self._port_no
 
     def observed_bps(self) -> float:

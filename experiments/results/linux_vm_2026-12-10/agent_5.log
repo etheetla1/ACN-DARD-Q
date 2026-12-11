@@ -1,0 +1,107 @@
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+[agent] mode=direct hot_edge_bps=0.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.08 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.02 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=2.10 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.53 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.98 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.17 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.55 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.11 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.53 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.98 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.23 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.50 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.17 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.57 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.17 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.57 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.13 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.57 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.19 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.54 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.15 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.58 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.98 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.19 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.56 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.19 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.56 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.21 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.53 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.21 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.58 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.11 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.56 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.19 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.58 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.00 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.21 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.53 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.99 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=10.01 Mb/s threshold=7.0 Mb/s
+[agent] mode=alternate hot_edge_bps=9.98 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=0.21 Mb/s threshold=7.0 Mb/s
+[agent] mode=direct hot_edge_bps=9.56 Mb/s threshold=7.0 Mb/s

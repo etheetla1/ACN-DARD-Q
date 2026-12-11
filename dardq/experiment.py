@@ -40,6 +40,7 @@ def main() -> int:
 
         from mininet.log import info, setLogLevel
         from mininet.net import Mininet
+        from mininet.link import TCLink
         from mininet.node import OVSSwitch
     except ImportError:
         print("Mininet is not installed or this is not a supported environment.", file=sys.stderr)
@@ -57,8 +58,10 @@ def main() -> int:
         topo=topo,
         controller=None,
         switch=partial(OVSSwitch, protocols="OpenFlow13"),
-        waitConnected=True,
+        link=TCLink,  # without TCLink the bw/delay link params are silently ignored (no bottleneck)
+        waitConnected=False,  # no controller exists; waiting for one hangs forever
         autoSetMacs=True,
+        autoStaticArp=True,  # flows match only dl_dst, so ARP broadcasts would be dropped
     )
 
     out_path = args.out or Path("experiments/results") / f"ping_{args.mode}.csv"
@@ -82,9 +85,8 @@ def main() -> int:
             time.sleep(0.4)
 
     net.start()
-    net.pingAll()
-
     install_mode(net, "direct")
+    net.pingAll()
     mode_state["mode"] = "direct"
 
     h1, h2 = net.get("h1"), net.get("h2")
