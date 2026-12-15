@@ -1,0 +1,6 @@
+{"t": 1797142128.6511066, "switch": "s1", "mode": "direct", "n_rules": 2, "reason": "init", "rate_bps": null}
+{"t": 1797142128.6565115, "switch": "s2", "mode": "direct", "n_rules": 2, "reason": "init", "rate_bps": null}
+{"t": 1797142128.661834, "switch": "s3", "mode": "direct", "n_rules": 0, "reason": "init", "rate_bps": null}
+{"t": 1797142140.8023396, "switch": "s1", "mode": "alternate", "n_rules": 2, "reason": "agent", "rate_bps": 12286020.638448404}
+{"t": 1797142140.8095047, "switch": "s2", "mode": "alternate", "n_rules": 2, "reason": "agent", "rate_bps": 12286020.638448404}
+{"t": 1797142140.8157635, "switch": "s3", "mode": "alternate", "n_rules": 2, "reason": "agent", "rate_bps": 12286020.638448404}

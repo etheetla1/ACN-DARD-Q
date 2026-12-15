@@ -1,0 +1,1 @@
+{"scenario": "fail3", "policy": "oracle_now", "seed": 4, "revalidator": 500, "sent": 58832, "loss_pct": 0.09178678270329073, "worst_flow_loss_pct": 0.38142248148979135, "p50_ms": 4.1, "p99_ms": 19.2, "p99_delivered_ms": 18.5, "moves": 16, "decisions": 590, "ctl_overrun": 403, "ctl_errors": [], "sender_max_lag_s": 0.0009980201721191406}

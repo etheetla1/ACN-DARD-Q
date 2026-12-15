@@ -1,0 +1,1 @@
+{"scenario": "fail3", "policy": "opt_fast", "seed": 5, "revalidator": 500, "sent": 59020, "loss_pct": 0.1626567265333785, "worst_flow_loss_pct": 0.5790866975512905, "p50_ms": 4.1, "p99_ms": 83.7, "p99_delivered_ms": 82.7, "moves": 721, "decisions": 590, "ctl_overrun": 372, "ctl_errors": [], "sender_max_lag_s": 0.00031948089599609375}

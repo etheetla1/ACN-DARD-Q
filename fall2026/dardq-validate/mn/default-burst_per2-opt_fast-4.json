@@ -1,0 +1,1 @@
+{"scenario": "burst_per2", "policy": "opt_fast", "seed": 4, "revalidator": 500, "sent": 39464, "loss_pct": 2.0094263125886886, "worst_flow_loss_pct": 4.0294430110790715, "p50_ms": 6.2, "p99_ms": Infinity, "p99_delivered_ms": 87.1, "moves": 297, "decisions": 590, "ctl_overrun": 20, "ctl_errors": [], "sender_max_lag_s": 0.002716541290283203}

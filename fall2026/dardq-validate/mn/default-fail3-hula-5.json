@@ -1,0 +1,1 @@
+{"scenario": "fail3", "policy": "hula", "seed": 5, "revalidator": 500, "sent": 59020, "loss_pct": 0.1389359539139275, "worst_flow_loss_pct": 0.3892733564013841, "p50_ms": 4.1, "p99_ms": 82.4, "p99_delivered_ms": 81.8, "moves": 266, "decisions": 590, "ctl_overrun": 383, "snap_gap_ms": [52.4, 57.6], "ctl_errors": [], "sender_max_lag_s": 0.02046513557434082}

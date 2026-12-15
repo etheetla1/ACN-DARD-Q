@@ -1,0 +1,1 @@
+{"scenario": "shift2", "policy": "opt_slow_sf", "seed": 4, "revalidator": 500, "sent": 49499, "loss_pct": 0.02626315683145114, "worst_flow_loss_pct": 0.08631851532153648, "p50_ms": 5.7, "p99_ms": 75.6, "p99_delivered_ms": 75.4, "moves": 73, "decisions": 59, "ctl_overrun": 10, "ctl_errors": [], "sender_max_lag_s": 0.0010936260223388672}

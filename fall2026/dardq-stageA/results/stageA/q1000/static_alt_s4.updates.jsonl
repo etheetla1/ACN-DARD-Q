@@ -1,0 +1,3 @@
+{"t": 1797142538.6984875, "switch": "s1", "mode": "alternate", "n_rules": 2, "reason": "init", "rate_bps": null}
+{"t": 1797142538.7040648, "switch": "s2", "mode": "alternate", "n_rules": 2, "reason": "init", "rate_bps": null}
+{"t": 1797142538.7096236, "switch": "s3", "mode": "alternate", "n_rules": 2, "reason": "init", "rate_bps": null}

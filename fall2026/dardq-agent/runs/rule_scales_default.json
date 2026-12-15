@@ -1,0 +1,9 @@
+{
+ "ecmp": 1.0,
+ "greedy": 0.5,
+ "greedy_cap": 0.5,
+ "local": 1.5,
+ "hula": 1.0,
+ "opt_slow": 0.5,
+ "opt_slow_sf": 1.0
+}

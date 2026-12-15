@@ -1,0 +1,1 @@
+{"scenario": "shift2", "policy": "ecmp", "seed": 3, "revalidator": 500, "sent": 49385, "loss_pct": 0.0, "worst_flow_loss_pct": 0.0, "p50_ms": 4.1, "p99_ms": 10.4, "p99_delivered_ms": 10.4, "moves": 0, "decisions": 295, "ctl_overrun": 0, "snap_gap_ms": [52.9, 61.8], "ctl_errors": [], "sender_max_lag_s": 0.0012137889862060547}

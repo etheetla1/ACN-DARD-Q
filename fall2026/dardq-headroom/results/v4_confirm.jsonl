@@ -1,0 +1,600 @@
+{"scenario": "fail3", "policy": "ecmp", "seed": 431, "p99": Infinity, "loss": 12.152121048365307}
+{"scenario": "fail3", "policy": "ecmp", "seed": 432, "p99": Infinity, "loss": 6.246291052747588}
+{"scenario": "fail3", "policy": "ecmp", "seed": 433, "p99": Infinity, "loss": 6.046165804859914}
+{"scenario": "fail3", "policy": "ecmp", "seed": 434, "p99": Infinity, "loss": 1.418595979797295}
+{"scenario": "fail3", "policy": "ecmp", "seed": 435, "p99": Infinity, "loss": 4.939720110867384}
+{"scenario": "fail3", "policy": "ecmp", "seed": 436, "p99": Infinity, "loss": 13.328173895487735}
+{"scenario": "fail3", "policy": "ecmp", "seed": 437, "p99": Infinity, "loss": 4.091760773788423}
+{"scenario": "fail3", "policy": "ecmp", "seed": 438, "p99": Infinity, "loss": 7.153469525578254}
+{"scenario": "fail3", "policy": "ecmp", "seed": 439, "p99": Infinity, "loss": 10.368182512603758}
+{"scenario": "fail3", "policy": "ecmp", "seed": 440, "p99": Infinity, "loss": 3.842181017695369}
+{"scenario": "fail3", "policy": "ecmp", "seed": 441, "p99": Infinity, "loss": 1.5389298518568626}
+{"scenario": "fail3", "policy": "ecmp", "seed": 442, "p99": Infinity, "loss": 10.488242867791557}
+{"scenario": "fail3", "policy": "ecmp", "seed": 443, "p99": Infinity, "loss": 3.332601388443153}
+{"scenario": "fail3", "policy": "ecmp", "seed": 444, "p99": Infinity, "loss": 2.558369743309667}
+{"scenario": "fail3", "policy": "ecmp", "seed": 445, "p99": Infinity, "loss": 4.890207715133531}
+{"scenario": "fail3", "policy": "ecmp", "seed": 446, "p99": Infinity, "loss": 23.445879852936216}
+{"scenario": "fail3", "policy": "ecmp", "seed": 447, "p99": Infinity, "loss": 15.86991321931081}
+{"scenario": "fail3", "policy": "ecmp", "seed": 448, "p99": Infinity, "loss": 15.46582480438583}
+{"scenario": "fail3", "policy": "ecmp", "seed": 449, "p99": Infinity, "loss": 14.975484790390716}
+{"scenario": "fail3", "policy": "ecmp", "seed": 450, "p99": Infinity, "loss": 10.032018874283787}
+{"scenario": "fail3", "policy": "ecmp", "seed": 451, "p99": Infinity, "loss": 5.441315505132361}
+{"scenario": "fail3", "policy": "ecmp", "seed": 452, "p99": Infinity, "loss": 2.598262168216686}
+{"scenario": "fail3", "policy": "ecmp", "seed": 453, "p99": Infinity, "loss": 11.937976631326197}
+{"scenario": "fail3", "policy": "ecmp", "seed": 454, "p99": Infinity, "loss": 4.256366723259762}
+{"scenario": "fail3", "policy": "ecmp", "seed": 455, "p99": Infinity, "loss": 10.068533716896523}
+{"scenario": "fail3", "policy": "ecmp", "seed": 456, "p99": Infinity, "loss": 6.67482236224695}
+{"scenario": "fail3", "policy": "ecmp", "seed": 457, "p99": Infinity, "loss": 21.47632784659766}
+{"scenario": "fail3", "policy": "ecmp", "seed": 458, "p99": Infinity, "loss": 9.20312737466016}
+{"scenario": "fail3", "policy": "ecmp", "seed": 459, "p99": Infinity, "loss": 10.001017742646809}
+{"scenario": "fail3", "policy": "ecmp", "seed": 460, "p99": Infinity, "loss": 7.022211744101847}
+{"scenario": "fail3", "policy": "greedy", "seed": 431, "p99": 23.3, "loss": 0.06417184544717644}
+{"scenario": "fail3", "policy": "greedy", "seed": 432, "p99": 87.8, "loss": 0.564607741738585}
+{"scenario": "fail3", "policy": "greedy", "seed": 433, "p99": 84.8, "loss": 0.3362736151948359}
+{"scenario": "fail3", "policy": "greedy", "seed": 434, "p99": 19.1, "loss": 0.06440459645435748}
+{"scenario": "fail3", "policy": "greedy", "seed": 435, "p99": 47.9, "loss": 0.06971722015337789}
+{"scenario": "fail3", "policy": "greedy", "seed": 436, "p99": 88.4, "loss": 0.9522527675897574}
+{"scenario": "fail3", "policy": "greedy", "seed": 437, "p99": 86.1, "loss": 0.42200503029996117}
+{"scenario": "fail3", "policy": "greedy", "seed": 438, "p99": 19.5, "loss": 0.06753334458889076}
+{"scenario": "fail3", "policy": "greedy", "seed": 439, "p99": 25.6, "loss": 0.0916636960839232}
+{"scenario": "fail3", "policy": "greedy", "seed": 440, "p99": 84.1, "loss": 0.20828041656083313}
+{"scenario": "fail3", "policy": "greedy", "seed": 441, "p99": 16.7, "loss": 0.0862477169721978}
+{"scenario": "fail3", "policy": "greedy", "seed": 442, "p99": 19.7, "loss": 0.08978789726909263}
+{"scenario": "fail3", "policy": "greedy", "seed": 443, "p99": 87.5, "loss": 0.4239650017735588}
+{"scenario": "fail3", "policy": "greedy", "seed": 444, "p99": 23.6, "loss": 0.0665619879847078}
+{"scenario": "fail3", "policy": "greedy", "seed": 445, "p99": 88.0, "loss": 0.6714709622721492}
+{"scenario": "fail3", "policy": "greedy", "seed": 446, "p99": 87.6, "loss": 0.4486120012142881}
+{"scenario": "fail3", "policy": "greedy", "seed": 447, "p99": 26.4, "loss": 0.07077260089308282}
+{"scenario": "fail3", "policy": "greedy", "seed": 448, "p99": 20.1, "loss": 0.07298402837890591}
+{"scenario": "fail3", "policy": "greedy", "seed": 449, "p99": 23.2, "loss": 0.061075954735931325}
+{"scenario": "fail3", "policy": "greedy", "seed": 450, "p99": 84.6, "loss": 0.22581732389619144}
+{"scenario": "fail3", "policy": "greedy", "seed": 451, "p99": 17.0, "loss": 0.07597244732576985}
+{"scenario": "fail3", "policy": "greedy", "seed": 452, "p99": 53.9, "loss": 0.056004344579458284}
+{"scenario": "fail3", "policy": "greedy", "seed": 453, "p99": 17.1, "loss": 0.13527452273457446}
+{"scenario": "fail3", "policy": "greedy", "seed": 454, "p99": 86.7, "loss": 0.3616298811544992}
+{"scenario": "fail3", "policy": "greedy", "seed": 455, "p99": 66.3, "loss": 0.07445638378881463}
+{"scenario": "fail3", "policy": "greedy", "seed": 456, "p99": 53.4, "loss": 0.09049470438396567}
+{"scenario": "fail3", "policy": "greedy", "seed": 457, "p99": 17.6, "loss": 0.08145257084676735}
+{"scenario": "fail3", "policy": "greedy", "seed": 458, "p99": 88.0, "loss": 0.6281767675914824}
+{"scenario": "fail3", "policy": "greedy", "seed": 459, "p99": 76.8, "loss": 0.17980120093632324}
+{"scenario": "fail3", "policy": "greedy", "seed": 460, "p99": 86.0, "loss": 0.2475455938568277}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 431, "p99": 23.3, "loss": 0.06417184544717644}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 432, "p99": 87.8, "loss": 0.564607741738585}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 433, "p99": 84.8, "loss": 0.3362736151948359}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 434, "p99": 19.1, "loss": 0.06440459645435748}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 435, "p99": 47.9, "loss": 0.06971722015337789}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 436, "p99": 88.4, "loss": 0.9522527675897574}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 437, "p99": 86.1, "loss": 0.42200503029996117}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 438, "p99": 19.5, "loss": 0.06753334458889076}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 439, "p99": 25.6, "loss": 0.0916636960839232}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 440, "p99": 84.1, "loss": 0.20828041656083313}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 441, "p99": 16.7, "loss": 0.0862477169721978}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 442, "p99": 19.7, "loss": 0.08978789726909263}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 443, "p99": 87.5, "loss": 0.4239650017735588}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 444, "p99": 23.6, "loss": 0.0665619879847078}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 445, "p99": 88.0, "loss": 0.6714709622721492}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 446, "p99": 87.6, "loss": 0.4486120012142881}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 447, "p99": 26.4, "loss": 0.07077260089308282}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 448, "p99": 20.1, "loss": 0.07298402837890591}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 449, "p99": 23.2, "loss": 0.061075954735931325}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 450, "p99": 84.6, "loss": 0.22581732389619144}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 451, "p99": 17.0, "loss": 0.07597244732576985}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 452, "p99": 53.9, "loss": 0.056004344579458284}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 453, "p99": 17.1, "loss": 0.13527452273457446}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 454, "p99": 86.7, "loss": 0.3616298811544992}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 455, "p99": 66.3, "loss": 0.07445638378881463}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 456, "p99": 53.4, "loss": 0.09049470438396567}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 457, "p99": 17.6, "loss": 0.08145257084676735}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 458, "p99": 88.0, "loss": 0.6281767675914824}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 459, "p99": 76.8, "loss": 0.17980120093632324}
+{"scenario": "fail3", "policy": "greedy_cap", "seed": 460, "p99": 86.0, "loss": 0.2475455938568277}
+{"scenario": "fail3", "policy": "local", "seed": 431, "p99": 23.4, "loss": 0.06417184544717644}
+{"scenario": "fail3", "policy": "local", "seed": 432, "p99": 78.7, "loss": 0.1407280557486563}
+{"scenario": "fail3", "policy": "local", "seed": 433, "p99": 87.7, "loss": 0.5711582006826861}
+{"scenario": "fail3", "policy": "local", "seed": 434, "p99": 86.6, "loss": 0.32371784007321786}
+{"scenario": "fail3", "policy": "local", "seed": 435, "p99": 73.7, "loss": 0.2142529204713564}
+{"scenario": "fail3", "policy": "local", "seed": 436, "p99": 87.9, "loss": 0.6023082876274437}
+{"scenario": "fail3", "policy": "local", "seed": 437, "p99": 73.9, "loss": 0.1468577505443865}
+{"scenario": "fail3", "policy": "local", "seed": 438, "p99": 20.4, "loss": 0.06753334458889076}
+{"scenario": "fail3", "policy": "local", "seed": 439, "p99": 25.6, "loss": 0.0916636960839232}
+{"scenario": "fail3", "policy": "local", "seed": 440, "p99": 86.3, "loss": 0.2946405892811786}
+{"scenario": "fail3", "policy": "local", "seed": 441, "p99": 16.8, "loss": 0.0862477169721978}
+{"scenario": "fail3", "policy": "local", "seed": 442, "p99": 18.2, "loss": 0.08978789726909263}
+{"scenario": "fail3", "policy": "local", "seed": 443, "p99": 85.2, "loss": 0.2955931287265848}
+{"scenario": "fail3", "policy": "local", "seed": 444, "p99": 26.5, "loss": 0.05632168214090661}
+{"scenario": "fail3", "policy": "local", "seed": 445, "p99": 54.7, "loss": 0.08139041966935143}
+{"scenario": "fail3", "policy": "local", "seed": 446, "p99": 87.1, "loss": 0.33730225655209634}
+{"scenario": "fail3", "policy": "local", "seed": 447, "p99": 24.4, "loss": 0.08930828207936642}
+{"scenario": "fail3", "policy": "local", "seed": 448, "p99": 25.2, "loss": 0.07637863435001782}
+{"scenario": "fail3", "policy": "local", "seed": 449, "p99": 32.5, "loss": 0.061075954735931325}
+{"scenario": "fail3", "policy": "local", "seed": 450, "p99": 55.6, "loss": 0.0690933602965959}
+{"scenario": "fail3", "policy": "local", "seed": 451, "p99": 85.2, "loss": 0.31233117233927604}
+{"scenario": "fail3", "policy": "local", "seed": 452, "p99": 77.0, "loss": 0.09164347294820446}
+{"scenario": "fail3", "policy": "local", "seed": 453, "p99": 54.1, "loss": 0.20798457870440826}
+{"scenario": "fail3", "policy": "local", "seed": 454, "p99": 45.9, "loss": 0.12054329371816638}
+{"scenario": "fail3", "policy": "local", "seed": 455, "p99": 40.5, "loss": 0.06599543108554023}
+{"scenario": "fail3", "policy": "local", "seed": 456, "p99": 73.0, "loss": 0.19774768735755463}
+{"scenario": "fail3", "policy": "local", "seed": 457, "p99": 18.7, "loss": 0.08145257084676735}
+{"scenario": "fail3", "policy": "local", "seed": 458, "p99": 87.8, "loss": 0.5944038230973168}
+{"scenario": "fail3", "policy": "local", "seed": 459, "p99": 76.8, "loss": 0.17980120093632324}
+{"scenario": "fail3", "policy": "local", "seed": 460, "p99": 85.0, "loss": 0.2256538066449994}
+{"scenario": "fail3", "policy": "hula", "seed": 431, "p99": 34.5, "loss": 0.07599297487165631}
+{"scenario": "fail3", "policy": "hula", "seed": 432, "p99": 83.7, "loss": 0.15937876193221315}
+{"scenario": "fail3", "policy": "hula", "seed": 433, "p99": 72.3, "loss": 0.18756970495792355}
+{"scenario": "fail3", "policy": "hula", "seed": 434, "p99": 54.9, "loss": 0.09830175248296667}
+{"scenario": "fail3", "policy": "hula", "seed": 435, "p99": 29.1, "loss": 0.0918226802020099}
+{"scenario": "fail3", "policy": "hula", "seed": 436, "p99": 76.8, "loss": 0.17665466536559105}
+{"scenario": "fail3", "policy": "hula", "seed": 437, "p99": 86.6, "loss": 0.40174878884556303}
+{"scenario": "fail3", "policy": "hula", "seed": 438, "p99": 52.2, "loss": 0.0709100118183353}
+{"scenario": "fail3", "policy": "hula", "seed": 439, "p99": 69.0, "loss": 0.08657126852370525}
+{"scenario": "fail3", "policy": "hula", "seed": 440, "p99": 77.8, "loss": 0.11176022352044704}
+{"scenario": "fail3", "policy": "hula", "seed": 441, "p99": 85.9, "loss": 0.41263613610227967}
+{"scenario": "fail3", "policy": "hula", "seed": 442, "p99": 85.6, "loss": 0.2744460256149624}
+{"scenario": "fail3", "policy": "hula", "seed": 443, "p99": 39.7, "loss": 0.06756414370893367}
+{"scenario": "fail3", "policy": "hula", "seed": 444, "p99": 40.3, "loss": 0.08362916439104315}
+{"scenario": "fail3", "policy": "hula", "seed": 445, "p99": 26.7, "loss": 0.05765154726579059}
+{"scenario": "fail3", "policy": "hula", "seed": 446, "p99": 72.0, "loss": 0.1484129928829224}
+{"scenario": "fail3", "policy": "hula", "seed": 447, "p99": 30.3, "loss": 0.06908753896705704}
+{"scenario": "fail3", "policy": "hula", "seed": 448, "p99": 86.4, "loss": 0.3462498090534141}
+{"scenario": "fail3", "policy": "hula", "seed": 449, "p99": 39.7, "loss": 0.06446906333237196}
+{"scenario": "fail3", "policy": "hula", "seed": 450, "p99": 33.0, "loss": 0.07246376811594203}
+{"scenario": "fail3", "policy": "hula", "seed": 451, "p99": 77.3, "loss": 0.16713938411669368}
+{"scenario": "fail3", "policy": "hula", "seed": 452, "p99": 32.0, "loss": 0.0899463715973118}
+{"scenario": "fail3", "policy": "hula", "seed": 453, "p99": 49.8, "loss": 0.06932819290146942}
+{"scenario": "fail3", "policy": "hula", "seed": 454, "p99": 60.3, "loss": 0.0730050933786078}
+{"scenario": "fail3", "policy": "hula", "seed": 455, "p99": 53.4, "loss": 0.10153143243929266}
+{"scenario": "fail3", "policy": "hula", "seed": 456, "p99": 65.8, "loss": 0.1357420565759485}
+{"scenario": "fail3", "policy": "hula", "seed": 457, "p99": 56.7, "loss": 0.1052095706770745}
+{"scenario": "fail3", "policy": "hula", "seed": 458, "p99": 38.9, "loss": 0.04728212229183201}
+{"scenario": "fail3", "policy": "hula", "seed": 459, "p99": 83.5, "loss": 0.16453506123418257}
+{"scenario": "fail3", "policy": "hula", "seed": 460, "p99": 87.7, "loss": 0.6281258946163043}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 431, "p99": 79.9, "loss": 0.18069440691704944}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 432, "p99": 86.2, "loss": 0.37131860492717744}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 433, "p99": 86.7, "loss": 0.5762276521680354}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 434, "p99": 46.0, "loss": 0.08982746347581438}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 435, "p99": 53.7, "loss": 0.06631638014589604}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 436, "p99": 50.6, "loss": 0.07907399306840741}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 437, "p99": 85.1, "loss": 0.2464509376951773}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 438, "p99": 58.1, "loss": 0.05402667567111261}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 439, "p99": 80.5, "loss": 0.24952895045067983}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 440, "p99": 78.7, "loss": 0.13208026416052832}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 441, "p99": 65.9, "loss": 0.1724954339443956}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 442, "p99": 58.1, "loss": 0.04235278173070407}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 443, "p99": 55.2, "loss": 0.0929006975997838}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 444, "p99": 37.4, "loss": 0.0665619879847078}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 445, "p99": 37.3, "loss": 0.07460788469690546}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 446, "p99": 34.7, "loss": 0.06071440617937734}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 447, "p99": 72.1, "loss": 0.15839582104642347}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 448, "p99": 85.2, "loss": 0.3411579000967463}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 449, "p99": 54.6, "loss": 0.06616561763059227}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 450, "p99": 64.8, "loss": 0.19211324570273003}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 451, "p99": 53.3, "loss": 0.08272555375472718}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 452, "p99": 71.7, "loss": 0.14595071617677008}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 453, "p99": 84.9, "loss": 0.2316576201829588}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 454, "p99": 69.9, "loss": 0.06451612903225806}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 455, "p99": 37.1, "loss": 0.07107200270750487}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 456, "p99": 65.9, "loss": 0.06032980292264378}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 457, "p99": 37.3, "loss": 0.05939249957576786}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 458, "p99": 75.8, "loss": 0.09118695013424745}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 459, "p99": 66.7, "loss": 0.06954574753197408}
+{"scenario": "fail3", "policy": "opt_slow", "seed": 460, "p99": 68.4, "loss": 0.21049795395988752}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 431, "p99": 54.5, "loss": 0.06248311267225074}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 432, "p99": 38.0, "loss": 0.0695162685023483}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 433, "p99": Infinity, "loss": 1.2673628713373213}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 434, "p99": Infinity, "loss": 1.0965729975255076}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 435, "p99": 67.4, "loss": 0.25676342056487955}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 436, "p99": 68.2, "loss": 0.14300615767690703}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 437, "p99": 86.1, "loss": 0.41187690957276213}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 438, "p99": 75.5, "loss": 0.11649501941583656}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 439, "p99": 78.2, "loss": 0.21727690923596613}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 440, "p99": Infinity, "loss": 1.0854288375243417}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 441, "p99": 85.8, "loss": 0.37881350199553543}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 442, "p99": 72.6, "loss": 0.0779291183844955}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 443, "p99": 86.7, "loss": 0.543891356856916}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 444, "p99": 82.7, "loss": 0.18091206990715455}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 445, "p99": 86.8, "loss": 0.4612123781263247}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 446, "p99": 88.1, "loss": 0.6914696259317975}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 447, "p99": 87.0, "loss": 0.5072036397337603}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 448, "p99": 86.6, "loss": 0.420931140417876}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 449, "p99": 86.6, "loss": 0.4682489863088068}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 450, "p99": 87.2, "loss": 0.455005055611729}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 451, "p99": 87.7, "loss": 0.6516747703943814}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 452, "p99": 74.5, "loss": 0.1238883986151653}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 453, "p99": 73.1, "loss": 0.08116471364074469}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 454, "p99": 86.8, "loss": 0.5534804753820034}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 455, "p99": 87.7, "loss": 0.5245790676030121}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 456, "p99": 66.6, "loss": 0.07541225365330473}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 457, "p99": 68.1, "loss": 0.12217885627015103}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 458, "p99": 84.0, "loss": 0.1941944308414529}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 459, "p99": 87.9, "loss": 0.6666214336601418}
+{"scenario": "fail3", "policy": "opt_slow_sf", "seed": 460, "p99": 83.9, "loss": 0.18860616674805922}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 431, "p99": 19.3, "loss": 0.07599297487165631}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 432, "p99": 21.9, "loss": 0.07968938096610657}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 433, "p99": 24.2, "loss": 0.07604177228023928}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 434, "p99": 21.5, "loss": 0.05762516524863564}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 435, "p99": 17.2, "loss": 0.06121512013467326}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 436, "p99": 16.2, "loss": 0.08075641845284162}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 437, "p99": 20.6, "loss": 0.07764892557519286}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 438, "p99": 19.9, "loss": 0.060780010130001685}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 439, "p99": 20.9, "loss": 0.07638641340326933}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 440, "p99": 21.5, "loss": 0.05588011176022352}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 441, "p99": 16.0, "loss": 0.06933639991882568}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 442, "p99": 19.5, "loss": 0.09825845361523344}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 443, "p99": 19.0, "loss": 0.07094235089438035}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 444, "p99": 17.3, "loss": 0.044374658656471874}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 445, "p99": 16.9, "loss": 0.0830860534124629}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 446, "p99": 21.1, "loss": 0.06577394002765878}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 447, "p99": 22.7, "loss": 0.0640323531889797}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 448, "p99": 21.9, "loss": 0.047524483595566644}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 449, "p99": 20.4, "loss": 0.05768284613949069}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 450, "p99": 24.2, "loss": 0.07920458375463431}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 451, "p99": 15.7, "loss": 0.07934900054024852}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 452, "p99": 21.0, "loss": 0.04582173647410223}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 453, "p99": 18.1, "loss": 0.08623750824329122}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 454, "p99": 15.8, "loss": 0.042444821731748725}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 455, "p99": 24.1, "loss": 0.06937981216684999}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 456, "p99": 19.4, "loss": 0.06200563078160611}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 457, "p99": 19.2, "loss": 0.054301713897844904}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 458, "p99": 25.5, "loss": 0.04728212229183201}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 459, "p99": 20.6, "loss": 0.0644570342979272}
+{"scenario": "fail3", "policy": "tier_selector", "seed": 460, "p99": 22.3, "loss": 0.0656753616354849}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 431, "p99": 17.3, "loss": 0.09119156984598757}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 432, "p99": 23.2, "loss": 0.07290730599026772}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 433, "p99": 22.7, "loss": 0.06252323498597452}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 434, "p99": 17.0, "loss": 0.06609945425578793}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 435, "p99": 16.7, "loss": 0.05951470013093234}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 436, "p99": 15.5, "loss": 0.08916854537501262}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 437, "p99": 24.6, "loss": 0.0827129859387924}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 438, "p99": 19.0, "loss": 0.07428667904777984}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 439, "p99": 18.5, "loss": 0.07638641340326933}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 440, "p99": 22.9, "loss": 0.05588011176022352}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 441, "p99": 15.3, "loss": 0.07102753162416289}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 442, "p99": 18.0, "loss": 0.06437622823067018}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 443, "p99": 14.4, "loss": 0.07600966167255038}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 444, "p99": 16.3, "loss": 0.06485527034407428}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 445, "p99": 21.1, "loss": 0.069520983467571}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 446, "p99": 18.6, "loss": 0.06071440617937734}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 447, "p99": 19.9, "loss": 0.06740247704103126}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 448, "p99": 18.7, "loss": 0.04582718061001069}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 449, "p99": 22.7, "loss": 0.06446906333237196}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 450, "p99": 26.1, "loss": 0.07751937984496124}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 451, "p99": 16.1, "loss": 0.08779038357644517}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 452, "p99": 18.7, "loss": 0.044124635123209556}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 453, "p99": 23.2, "loss": 0.08116471364074469}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 454, "p99": 15.8, "loss": 0.03735144312393888}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 455, "p99": 20.3, "loss": 0.04230476351637194}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 456, "p99": 22.1, "loss": 0.06200563078160611}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 457, "p99": 19.6, "loss": 0.05599864245715255}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 458, "p99": 25.8, "loss": 0.05403671119066516}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 459, "p99": 18.6, "loss": 0.0627607965532449}
+{"scenario": "fail3", "policy": "oracle_now", "seed": 460, "p99": 21.2, "loss": 0.0858831652156341}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 431, "p99": Infinity, "loss": 15.859851838046872}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 432, "p99": Infinity, "loss": 1.0390178547015558}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 433, "p99": Infinity, "loss": 1.5890452954551262}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 434, "p99": 88.3, "loss": 0.8561778336344357}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 435, "p99": 87.3, "loss": 0.42914339143151686}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 436, "p99": 86.7, "loss": 0.4373496610540127}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 437, "p99": Infinity, "loss": 6.798530047557285}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 438, "p99": Infinity, "loss": 2.524007600267036}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 439, "p99": Infinity, "loss": 5.396252533742028}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 440, "p99": 88.2, "loss": 0.717943439437997}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 441, "p99": Infinity, "loss": 12.808769792935445}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 442, "p99": Infinity, "loss": 3.826770097336825}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 443, "p99": Infinity, "loss": 4.904729348116881}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 444, "p99": Infinity, "loss": 6.139383073599044}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 445, "p99": Infinity, "loss": 9.526634238937003}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 446, "p99": Infinity, "loss": 21.882271399574236}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 447, "p99": Infinity, "loss": 17.74635508220453}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 448, "p99": Infinity, "loss": 5.662759242560866}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 449, "p99": 87.2, "loss": 0.45462718002722624}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 450, "p99": Infinity, "loss": 11.05567155679692}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 451, "p99": Infinity, "loss": 1.4190523198420533}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 452, "p99": Infinity, "loss": 6.455242431378706}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 453, "p99": Infinity, "loss": 3.420562579633441}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 454, "p99": Infinity, "loss": 10.377978822302337}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 455, "p99": Infinity, "loss": 1.206947306446865}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 456, "p99": 88.4, "loss": 0.9902394063290242}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 457, "p99": Infinity, "loss": 10.878231309154051}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 458, "p99": 83.8, "loss": 0.14835616075449704}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 459, "p99": Infinity, "loss": 11.13112300550468}
+{"scenario": "burst_rand2", "policy": "ecmp", "seed": 460, "p99": 86.9, "loss": 0.5528807999576743}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 431, "p99": Infinity, "loss": 1.5188929786143597}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 432, "p99": 87.3, "loss": 0.8831651764963224}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 433, "p99": Infinity, "loss": 1.1675139871752294}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 434, "p99": 88.4, "loss": 0.9792370329641558}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 435, "p99": Infinity, "loss": 1.2131092517561315}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 436, "p99": Infinity, "loss": 1.968073474743057}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 437, "p99": Infinity, "loss": 1.5537181150021617}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 438, "p99": Infinity, "loss": 2.6703640938735687}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 439, "p99": Infinity, "loss": 2.9762199040885946}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 440, "p99": 88.4, "loss": 0.923805357556419}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 441, "p99": Infinity, "loss": 2.721071863580999}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 442, "p99": Infinity, "loss": 2.57423785760166}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 443, "p99": Infinity, "loss": 1.566540828156119}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 444, "p99": Infinity, "loss": 1.5492116029972878}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 445, "p99": Infinity, "loss": 1.8460078301103333}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 446, "p99": Infinity, "loss": 2.4679439576216646}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 447, "p99": Infinity, "loss": 1.8896701478647502}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 448, "p99": Infinity, "loss": 1.0356820816694576}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 449, "p99": Infinity, "loss": 1.4923072971515168}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 450, "p99": Infinity, "loss": 1.6351655503430322}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 451, "p99": Infinity, "loss": 2.7393879565646593}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 452, "p99": Infinity, "loss": 1.0518879032891122}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 453, "p99": Infinity, "loss": 1.4260511614231108}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 454, "p99": Infinity, "loss": 2.639276239711584}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 455, "p99": Infinity, "loss": 1.9348623116653731}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 456, "p99": Infinity, "loss": 2.0537423486871647}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 457, "p99": Infinity, "loss": 1.6459194404363031}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 458, "p99": Infinity, "loss": 1.009351736561846}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 459, "p99": Infinity, "loss": 1.5753025037416606}
+{"scenario": "burst_rand2", "policy": "greedy", "seed": 460, "p99": Infinity, "loss": 1.9707951960213745}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 431, "p99": Infinity, "loss": 1.5188929786143597}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 432, "p99": 87.3, "loss": 0.8831651764963224}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 433, "p99": Infinity, "loss": 1.1675139871752294}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 434, "p99": 88.4, "loss": 0.9792370329641558}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 435, "p99": Infinity, "loss": 1.2131092517561315}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 436, "p99": Infinity, "loss": 1.968073474743057}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 437, "p99": Infinity, "loss": 1.5537181150021617}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 438, "p99": Infinity, "loss": 2.6703640938735687}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 439, "p99": Infinity, "loss": 2.9762199040885946}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 440, "p99": 88.4, "loss": 0.923805357556419}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 441, "p99": Infinity, "loss": 2.721071863580999}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 442, "p99": Infinity, "loss": 2.57423785760166}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 443, "p99": Infinity, "loss": 1.566540828156119}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 444, "p99": Infinity, "loss": 1.5492116029972878}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 445, "p99": Infinity, "loss": 1.8460078301103333}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 446, "p99": Infinity, "loss": 2.4679439576216646}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 447, "p99": Infinity, "loss": 1.8896701478647502}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 448, "p99": Infinity, "loss": 1.0356820816694576}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 449, "p99": Infinity, "loss": 1.4923072971515168}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 450, "p99": Infinity, "loss": 1.6351655503430322}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 451, "p99": Infinity, "loss": 2.7393879565646593}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 452, "p99": Infinity, "loss": 1.0518879032891122}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 453, "p99": Infinity, "loss": 1.4260511614231108}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 454, "p99": Infinity, "loss": 2.639276239711584}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 455, "p99": Infinity, "loss": 1.9348623116653731}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 456, "p99": Infinity, "loss": 2.0537423486871647}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 457, "p99": Infinity, "loss": 1.6459194404363031}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 458, "p99": Infinity, "loss": 1.009351736561846}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 459, "p99": Infinity, "loss": 1.5753025037416606}
+{"scenario": "burst_rand2", "policy": "greedy_cap", "seed": 460, "p99": Infinity, "loss": 1.9707951960213745}
+{"scenario": "burst_rand2", "policy": "local", "seed": 431, "p99": 87.5, "loss": 0.9062106881610212}
+{"scenario": "burst_rand2", "policy": "local", "seed": 432, "p99": 86.8, "loss": 0.5003691247641703}
+{"scenario": "burst_rand2", "policy": "local", "seed": 433, "p99": Infinity, "loss": 1.3565643921007589}
+{"scenario": "burst_rand2", "policy": "local", "seed": 434, "p99": Infinity, "loss": 1.6861728589008458}
+{"scenario": "burst_rand2", "policy": "local", "seed": 435, "p99": Infinity, "loss": 1.4264822229148186}
+{"scenario": "burst_rand2", "policy": "local", "seed": 436, "p99": Infinity, "loss": 1.5768885001336346}
+{"scenario": "burst_rand2", "policy": "local", "seed": 437, "p99": Infinity, "loss": 2.942607003891051}
+{"scenario": "burst_rand2", "policy": "local", "seed": 438, "p99": Infinity, "loss": 1.9950700970574642}
+{"scenario": "burst_rand2", "policy": "local", "seed": 439, "p99": Infinity, "loss": 2.5189103673307955}
+{"scenario": "burst_rand2", "policy": "local", "seed": 440, "p99": Infinity, "loss": 1.0087233987802682}
+{"scenario": "burst_rand2", "policy": "local", "seed": 441, "p99": Infinity, "loss": 2.71863580998782}
+{"scenario": "burst_rand2", "policy": "local", "seed": 442, "p99": Infinity, "loss": 1.7169820643312417}
+{"scenario": "burst_rand2", "policy": "local", "seed": 443, "p99": 87.7, "loss": 0.71341517790791}
+{"scenario": "burst_rand2", "policy": "local", "seed": 444, "p99": Infinity, "loss": 2.434147014204937}
+{"scenario": "burst_rand2", "policy": "local", "seed": 445, "p99": Infinity, "loss": 1.6277138450587259}
+{"scenario": "burst_rand2", "policy": "local", "seed": 446, "p99": Infinity, "loss": 2.4011089657903857}
+{"scenario": "burst_rand2", "policy": "local", "seed": 447, "p99": Infinity, "loss": 1.3468100506669425}
+{"scenario": "burst_rand2", "policy": "local", "seed": 448, "p99": 87.2, "loss": 0.7059126626304264}
+{"scenario": "burst_rand2", "policy": "local", "seed": 449, "p99": 86.7, "loss": 0.4212364831890684}
+{"scenario": "burst_rand2", "policy": "local", "seed": 450, "p99": Infinity, "loss": 1.32602977465629}
+{"scenario": "burst_rand2", "policy": "local", "seed": 451, "p99": Infinity, "loss": 1.6312931885488648}
+{"scenario": "burst_rand2", "policy": "local", "seed": 452, "p99": 87.1, "loss": 0.6044430489049376}
+{"scenario": "burst_rand2", "policy": "local", "seed": 453, "p99": Infinity, "loss": 1.3549936293247085}
+{"scenario": "burst_rand2", "policy": "local", "seed": 454, "p99": Infinity, "loss": 2.0338752465818652}
+{"scenario": "burst_rand2", "policy": "local", "seed": 455, "p99": Infinity, "loss": 1.6244279712045389}
+{"scenario": "burst_rand2", "policy": "local", "seed": 456, "p99": Infinity, "loss": 1.9308486753480019}
+{"scenario": "burst_rand2", "policy": "local", "seed": 457, "p99": Infinity, "loss": 2.0861356355009906}
+{"scenario": "burst_rand2", "policy": "local", "seed": 458, "p99": 88.0, "loss": 0.6305136832066125}
+{"scenario": "burst_rand2", "policy": "local", "seed": 459, "p99": Infinity, "loss": 1.0730321402298268}
+{"scenario": "burst_rand2", "policy": "local", "seed": 460, "p99": Infinity, "loss": 2.843764880165071}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 431, "p99": 88.0, "loss": 0.8246750221311093}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 432, "p99": 83.6, "loss": 0.1476499056681158}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 433, "p99": 87.0, "loss": 0.5773701555833738}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 434, "p99": 88.3, "loss": 0.9556725054329327}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 435, "p99": 88.4, "loss": 0.9541847474287358}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 436, "p99": 77.8, "loss": 0.15307238136890444}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 437, "p99": Infinity, "loss": 1.01599654128837}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 438, "p99": 86.7, "loss": 0.46988137421044524}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 439, "p99": Infinity, "loss": 1.3200177979927818}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 440, "p99": 87.1, "loss": 0.4606160417899694}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 441, "p99": Infinity, "loss": 1.66626065773447}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 442, "p99": Infinity, "loss": 1.3167646622856861}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 443, "p99": 88.2, "loss": 0.8798787194197557}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 444, "p99": 87.3, "loss": 0.501080310761734}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 445, "p99": 88.0, "loss": 0.7142009728318899}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 446, "p99": 86.7, "loss": 0.32674884895291845}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 447, "p99": Infinity, "loss": 1.0210939923482576}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 448, "p99": 87.5, "loss": 0.7368285456653356}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 449, "p99": 87.0, "loss": 0.5162715434207484}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 450, "p99": 79.3, "loss": 0.14643273585161481}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 451, "p99": Infinity, "loss": 1.1451135241855874}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 452, "p99": 81.4, "loss": 0.07064918753434335}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 453, "p99": Infinity, "loss": 2.0778202489463884}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 454, "p99": 88.0, "loss": 0.7414461601251615}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 455, "p99": 86.0, "loss": 0.2756442850643616}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 456, "p99": Infinity, "loss": 1.2714768510859547}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 457, "p99": 86.4, "loss": 0.3961945755582186}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 458, "p99": 82.7, "loss": 0.1139163377222031}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 459, "p99": 86.3, "loss": 0.3221633139697116}
+{"scenario": "burst_rand2", "policy": "hula", "seed": 460, "p99": 73.9, "loss": 0.09258769377281625}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 431, "p99": Infinity, "loss": 4.209569957601453}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 432, "p99": Infinity, "loss": 2.8162852377436907}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 433, "p99": Infinity, "loss": 2.5572899368980404}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 434, "p99": Infinity, "loss": 3.280705888513602}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 435, "p99": Infinity, "loss": 3.047157824075184}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 436, "p99": Infinity, "loss": 2.7796000680321695}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 437, "p99": Infinity, "loss": 3.745136186770428}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 438, "p99": Infinity, "loss": 1.8435782878857905}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 439, "p99": Infinity, "loss": 3.4409452711721955}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 440, "p99": Infinity, "loss": 2.1589768662669515}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 441, "p99": Infinity, "loss": 4.170523751522533}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 442, "p99": Infinity, "loss": 3.5723108849251446}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 443, "p99": Infinity, "loss": 3.076602954727862}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 444, "p99": Infinity, "loss": 2.44104261481175}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 445, "p99": Infinity, "loss": 2.287341321627714}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 446, "p99": Infinity, "loss": 3.470468835090846}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 447, "p99": Infinity, "loss": 3.95253851721642}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 448, "p99": Infinity, "loss": 2.336725492721886}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 449, "p99": Infinity, "loss": 2.6815298076182157}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 450, "p99": Infinity, "loss": 1.521273422458443}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 451, "p99": Infinity, "loss": 2.976307996051333}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 452, "p99": Infinity, "loss": 1.7636130517832378}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 453, "p99": Infinity, "loss": 3.3421542683524454}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 454, "p99": Infinity, "loss": 1.4624855452010068}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 455, "p99": Infinity, "loss": 2.6922150560655123}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 456, "p99": Infinity, "loss": 2.0608323683028855}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 457, "p99": Infinity, "loss": 4.477976962019125}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 458, "p99": Infinity, "loss": 2.61212811614168}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 459, "p99": Infinity, "loss": 2.351538520078131}
+{"scenario": "burst_rand2", "policy": "opt_slow", "seed": 460, "p99": Infinity, "loss": 2.780276175863711}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 431, "p99": Infinity, "loss": 5.86124959232167}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 432, "p99": Infinity, "loss": 2.2967763103929126}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 433, "p99": Infinity, "loss": 1.811307258002708}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 434, "p99": Infinity, "loss": 3.9012384468358077}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 435, "p99": Infinity, "loss": 4.159574213037328}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 436, "p99": Infinity, "loss": 3.931287508807736}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 437, "p99": Infinity, "loss": 5.417747514051016}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 438, "p99": Infinity, "loss": 4.044061007548914}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 439, "p99": Infinity, "loss": 3.732634597320413}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 440, "p99": Infinity, "loss": 1.9067960165718845}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 441, "p99": Infinity, "loss": 6.962241169305725}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 442, "p99": Infinity, "loss": 2.9398685705815506}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 443, "p99": Infinity, "loss": 4.8839214054279}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 444, "p99": Infinity, "loss": 3.2846044223785227}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 445, "p99": Infinity, "loss": 3.3740657254715862}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 446, "p99": Infinity, "loss": 5.497796920639636}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 447, "p99": Infinity, "loss": 3.957708613380209}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 448, "p99": Infinity, "loss": 4.596161277856499}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 449, "p99": Infinity, "loss": 4.281714740708397}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 450, "p99": Infinity, "loss": 2.315806600319983}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 451, "p99": Infinity, "loss": 3.5463968410661404}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 452, "p99": Infinity, "loss": 2.409922285893712}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 453, "p99": Infinity, "loss": 2.3939037537979027}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 454, "p99": Infinity, "loss": 3.0338072239983673}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 455, "p99": Infinity, "loss": 2.0606417427141595}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 456, "p99": Infinity, "loss": 1.6354311913596293}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 457, "p99": Infinity, "loss": 4.142923524664335}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 458, "p99": Infinity, "loss": 3.9102445227435294}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 459, "p99": Infinity, "loss": 3.330712057025443}
+{"scenario": "burst_rand2", "policy": "opt_slow_sf", "seed": 460, "p99": Infinity, "loss": 3.2617321834823554}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 431, "p99": 83.1, "loss": 0.14676419885384148}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 432, "p99": 45.0, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 433, "p99": 80.3, "loss": 0.07919679125258668}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 434, "p99": 78.0, "loss": 0.09949467179849711}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 435, "p99": 68.3, "loss": 0.07671837165256168}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 436, "p99": 68.5, "loss": 0.0898996525499915}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 437, "p99": 85.5, "loss": 0.34587116299178555}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 438, "p99": 64.9, "loss": 0.1386535202588199}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 439, "p99": 86.8, "loss": 0.5734908785286993}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 440, "p99": 73.6, "loss": 0.14667661665937573}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 441, "p99": 78.5, "loss": 0.0876979293544458}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 442, "p99": 67.1, "loss": 0.12352388952023322}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 443, "p99": 81.6, "loss": 0.142683035581582}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 444, "p99": 84.9, "loss": 0.19767388406196845}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 445, "p99": 82.3, "loss": 0.11626527464705184}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 446, "p99": 70.0, "loss": 0.0742611020347542}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 447, "p99": 60.8, "loss": 0.05170096163788646}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 448, "p99": 69.4, "loss": 0.14942676800206106}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 449, "p99": 41.1, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 450, "p99": 29.7, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 451, "p99": 86.5, "loss": 0.37265547877591315}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 452, "p99": 84.9, "loss": 0.19101447000026167}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 453, "p99": 84.8, "loss": 0.16416740174458494}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 454, "p99": 86.2, "loss": 0.32650840078906196}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 455, "p99": 41.8, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 456, "p99": 69.3, "loss": 0.01890671897525583}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 457, "p99": 83.4, "loss": 0.20054293330724646}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 458, "p99": 66.0, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 459, "p99": 86.4, "loss": 0.3323101900002537}
+{"scenario": "burst_rand2", "policy": "tier_selector", "seed": 460, "p99": 46.6, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 431, "p99": 83.3, "loss": 0.13744583702185156}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 432, "p99": 33.8, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 433, "p99": 54.2, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 434, "p99": 76.6, "loss": 0.07331186343047155}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 435, "p99": 63.0, "loss": 0.04075663494042339}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 436, "p99": 60.5, "loss": 0.10447797458512526}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 437, "p99": 83.9, "loss": 0.15672287073065283}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 438, "p99": 84.3, "loss": 0.22081856930108354}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 439, "p99": 86.2, "loss": 0.3361843081030306}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 440, "p99": 79.8, "loss": 0.06175857543552662}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 441, "p99": 66.1, "loss": 0.05115712545676005}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 442, "p99": 77.8, "loss": 0.08646672266416325}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 443, "p99": 56.9, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 444, "p99": 81.9, "loss": 0.16779294809911277}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 445, "p99": 79.2, "loss": 0.07118282121248072}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 446, "p99": 80.6, "loss": 0.13862072379820783}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 447, "p99": 61.5, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 448, "p99": 49.3, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 449, "p99": 44.4, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 450, "p99": 31.5, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 451, "p99": 83.7, "loss": 0.12833168805528133}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 452, "p99": 57.2, "loss": 0.0}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 453, "p99": 85.0, "loss": 0.2033715573850828}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 454, "p99": 85.7, "loss": 0.2630206561911888}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 455, "p99": 68.3, "loss": 0.0026761581074209863}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 456, "p99": 81.2, "loss": 0.08035355564483729}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 457, "p99": 81.5, "loss": 0.1369561495756805}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 458, "p99": 63.8, "loss": 0.021193737250642435}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 459, "p99": 83.6, "loss": 0.15220314045813146}
+{"scenario": "burst_rand2", "policy": "oracle_now", "seed": 460, "p99": 47.5, "loss": 0.0}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 431, "p99": 14.5, "loss": 0.0793704404215077}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 432, "p99": 78.0, "loss": 0.12207734956509944}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 433, "p99": 87.1, "loss": 0.7164824765960323}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 434, "p99": 22.2, "loss": 0.06609945425578793}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 435, "p99": 25.7, "loss": 0.0850210001870462}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 436, "p99": 79.1, "loss": 0.31797839765806385}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 437, "p99": 81.9, "loss": 0.20593845478638106}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 438, "p99": 32.2, "loss": 0.06246834374472396}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 439, "p99": 39.6, "loss": 0.07978136511008131}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 440, "p99": 86.5, "loss": 0.4233341800016933}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 441, "p99": 87.0, "loss": 0.39741595075424474}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 442, "p99": 22.6, "loss": 0.0592938944229857}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 443, "p99": 86.1, "loss": 0.4205867945881121}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 444, "p99": 40.8, "loss": 0.06485527034407428}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 445, "p99": 82.2, "loss": 0.1949978804578211}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 446, "p99": 81.1, "loss": 0.12986136877255708}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 447, "p99": 74.2, "loss": 0.08425309630128908}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 448, "p99": 72.5, "loss": 0.061102907480014255}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 449, "p99": 67.6, "loss": 0.1730485384184721}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 450, "p99": 70.0, "loss": 0.14155712841253792}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 451, "p99": 85.4, "loss": 0.27181253376553216}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 452, "p99": 33.6, "loss": 0.06279274998302899}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 453, "p99": 42.8, "loss": 0.1488019750080319}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 454, "p99": 73.9, "loss": 0.11884550084889643}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 455, "p99": 69.7, "loss": 0.19290972163465606}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 456, "p99": 47.8, "loss": 0.06870894221745542}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 457, "p99": 66.7, "loss": 0.07466485660953674}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 458, "p99": 87.6, "loss": 0.49815093128894444}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 459, "p99": 84.9, "loss": 0.3121077450215422}
+{"scenario": "fail3", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 460, "p99": 81.0, "loss": 0.2744893319636933}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 431, "p99": Infinity, "loss": 3.5922284862321203}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 432, "p99": Infinity, "loss": 3.948267847865912}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 433, "p99": 86.6, "loss": 0.393429221061237}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 434, "p99": Infinity, "loss": 2.225538711282172}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 435, "p99": Infinity, "loss": 1.4025077317733932}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 436, "p99": Infinity, "loss": 1.9364871103336005}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 437, "p99": Infinity, "loss": 2.704820579334198}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 438, "p99": Infinity, "loss": 3.363631695167668}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 439, "p99": Infinity, "loss": 5.1243387551292825}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 440, "p99": Infinity, "loss": 2.6067265381745193}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 441, "p99": Infinity, "loss": 5.364190012180268}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 442, "p99": Infinity, "loss": 2.5347102129551855}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 443, "p99": Infinity, "loss": 3.7365119942926786}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 444, "p99": Infinity, "loss": 2.6249252976600927}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 445, "p99": Infinity, "loss": 2.9279867125400405}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 446, "p99": Infinity, "loss": 2.4209119263329866}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 447, "p99": Infinity, "loss": 2.6910350532519907}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 448, "p99": Infinity, "loss": 4.9285070204817725}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 449, "p99": Infinity, "loss": 3.9632188631751983}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 450, "p99": Infinity, "loss": 3.1754209941155733}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 451, "p99": Infinity, "loss": 2.978775913129319}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 452, "p99": Infinity, "loss": 1.5856817646597063}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 453, "p99": Infinity, "loss": 1.800940899735372}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 454, "p99": Infinity, "loss": 1.6846926512935627}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 455, "p99": Infinity, "loss": 2.17036422511842}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 456, "p99": Infinity, "loss": 1.7559615248268854}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 457, "p99": Infinity, "loss": 3.800533150725134}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 458, "p99": Infinity, "loss": 2.8081701857101224}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 459, "p99": Infinity, "loss": 2.265290073818523}
+{"scenario": "burst_rand2", "policy": "opt_aligned", "cfg": [0.25, 1.0, 0.85], "seed": 460, "p99": Infinity, "loss": 2.772340087826041}

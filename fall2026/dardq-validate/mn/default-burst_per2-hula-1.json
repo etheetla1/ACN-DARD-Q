@@ -1,0 +1,1 @@
+{"scenario": "burst_per2", "policy": "hula", "seed": 1, "revalidator": 500, "sent": 39453, "loss_pct": 1.8097483081134516, "worst_flow_loss_pct": 3.6412010642341315, "p50_ms": 10.8, "p99_ms": Infinity, "p99_delivered_ms": 87.7, "moves": 390, "decisions": 590, "ctl_overrun": 82, "snap_gap_ms": [51.7, 56.9], "ctl_errors": [], "sender_max_lag_s": 0.007688283920288086}

@@ -1,5 +1,7 @@
 # DARD-Q Prototype
 
+> **Note (December 2026).** The fast-path pipeline below (`experiments/run_fast_matrix.py`, `fast_matrix_samples.csv`, and the p99 figures `figures/p99_baseline_vs_dardq.png` and `figures/p99_timeseries_flash.png`) uses hard-coded, per-method RTT profiles with added noise. Those numbers are synthetic placeholders from the spring course prototype, **not measurements**, and should not be cited. Measured Mininet/Open vSwitch results, the corrected safety filter, and the simulator validation are in [`fall2026/`](fall2026/README.md).
+
 **DARD-Q (Decentralized Agentic Routing for Dynamic QoS)** is a course research prototype for adaptive routing under congestion.  
 The project uses a Mininet + Open vSwitch network and a local reflex-style routing policy that shifts traffic to an alternate path when the primary bottleneck link overloads.  
 It includes reproducible experiment scripts that generate result CSVs and figures used in the final report.

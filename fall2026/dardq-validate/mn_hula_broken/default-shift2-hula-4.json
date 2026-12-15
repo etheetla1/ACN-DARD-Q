@@ -1,0 +1,1 @@
+{"scenario": "shift2", "policy": "hula", "seed": 4, "revalidator": 500, "sent": 49499, "loss_pct": 33.66734681508717, "worst_flow_loss_pct": 56.126126126126124, "p50_ms": 87.0, "p99_ms": Infinity, "p99_delivered_ms": 87.4, "moves": 0, "decisions": 590, "ctl_overrun": 1, "ctl_errors": [], "sender_max_lag_s": 0.0014071464538574219}

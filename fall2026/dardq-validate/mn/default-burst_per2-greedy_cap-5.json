@@ -1,0 +1,1 @@
+{"scenario": "burst_per2", "policy": "greedy_cap", "seed": 5, "revalidator": 500, "sent": 39332, "loss_pct": 0.02796704973049934, "worst_flow_loss_pct": 0.08402719425559545, "p50_ms": 16.0, "p99_ms": 75.0, "p99_delivered_ms": 74.8, "moves": 5, "decisions": 118, "ctl_overrun": 2, "ctl_errors": [], "sender_max_lag_s": 0.0014641284942626953}

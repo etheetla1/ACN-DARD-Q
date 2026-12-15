@@ -1,0 +1,1 @@
+{"scenario": "shift2", "policy": "greedy_cap", "seed": 4, "revalidator": 500, "sent": 49499, "loss_pct": 0.0, "worst_flow_loss_pct": 0.0, "p50_ms": 4.1, "p99_ms": 12.2, "p99_delivered_ms": 12.2, "moves": 9, "decisions": 118, "ctl_overrun": 2, "ctl_errors": [], "sender_max_lag_s": 0.0015265941619873047}
